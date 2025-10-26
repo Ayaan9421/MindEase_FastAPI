@@ -203,5 +203,7 @@ async def chat_analysis(request: ChatRequest):
 
 from parallel_chain import DepressionReport, router_pc
 from tta import router_tta
+from chat_analysis import router_chat_analysis
 app.include_router(router=router_pc)
 app.include_router(router=router_tta)
+app.include_router(router=router_chat_analysis)
